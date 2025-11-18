@@ -1,0 +1,18 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: gateway-service
+    
+  cloud:
+    gateway:    
+      routes:
+        - id: CalculatriceService
+          uri: http://localhost:8084
+          predicates:
+            - Path=/api/calcul/**
+        - id: CalculStatistiqueService
+          uri: http://localhost:8083
+          predicates:
+            - Path=/api/stats/**
