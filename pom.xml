@@ -16,6 +16,7 @@
 		<module>calculatrice_service</module>
 		<module>calcul_statistique_service</module>
 		<module>gateway_service</module>
+		<module>statistique_service_feign_client</module>
 	</modules>
 	<name>mpi1</name>
 	<description>Demo project for Spring Boot</description>
